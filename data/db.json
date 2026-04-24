@@ -1,0 +1,19 @@
+{
+  "blogs": [
+    {
+      "title": "Renault Duster Safety Rating: 5 Stars From Bharat NCAP",
+      "img": "https://img.indianautosblog.com/2026/04/21/renault-duster-crash-test-cba1.jpg",
+      "body": "The Duster delivered an impressive score of 30.49 out of 32 in Adult Occupant Protection and 45 out of 49 in Child Occupant Protection. These results were achieved across multiple variants, including Turbo 160 MT and DCT trims, with the 5-star rating applicable across the entire lineup—no compromises between variants.\n\nBuilt on Renault’s RGMP platform, the new Duster has been engineered from the ground up to meet stringent safety benchmarks. Its reinforced structure ensures consistent crash protection, aligning with the brand’s global “Human First” philosophy.",
+      "author": "mario",
+      "id": "8-b-L6BR87c"
+    },
+    {
+      "title": "Driverless Robotaxi in Dubai: Pony.ai Begins Trials",
+      "img": "https://img.indianautosblog.com/2026/04/20/poni-ai-dubai-fb27.jpg",
+      "body": "These trials are part of Pony.ai’s collaboration with Dubai’s Roads and Transport Authority (RTA), which granted approval for public-road autonomous testing back in September 2025. The shift to fully driverless operations comes after months of real-world validation, bringing the service closer to public rollout.\n\nDubai’s broader vision is equally ambitious, targeting 25% of all city trips to be handled by autonomous mobility by 2030 as part of its smart city roadmap.\n\n\nGlobally, Pony.ai is scaling aggressively. The company plans to deploy over 3,000 robotaxis across more than 20 cities by 2026, with international markets expected to account for nearly half of its operations.\n\n",
+      "author": "yoshi",
+      "id": "iLNB9l03A_U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
